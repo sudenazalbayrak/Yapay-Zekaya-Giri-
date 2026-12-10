@@ -1,1 +1,0 @@
-# Yapay-Zek-ya-Giri-
